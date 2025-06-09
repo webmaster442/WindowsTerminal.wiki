@@ -12,7 +12,7 @@ A profile is a set of settings that can be applied to a terminal window.
 public class TerminalProfile : System.IEquatable`1[[Webmaster442.WindowsTerminal.Fragments.TerminalProfile, Webmaster442.WindowsTerminal, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TerminalProfile](./webmaster442.windowsterminal.fragments.terminalprofile.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TerminalProfile](webmaster442.windowsterminal.fragments.terminalprofile)<br>
 Implements [IEquatable&lt;TerminalProfile&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute), [RequiredMemberAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.requiredmemberattribute)
 
@@ -173,7 +173,7 @@ public TerminalBackgroundImageAlignment BackgroundImageAlignment { get; set; }
 
 #### Property Value
 
-[TerminalBackgroundImageAlignment](./webmaster442.windowsterminal.fragments.terminalbackgroundimagealignment.md)<br>
+[TerminalBackgroundImageAlignment](webmaster442.windowsterminal.fragments.terminalbackgroundimagealignment)<br>
 
 ### **BackgroundImageStretchMode**
 
@@ -185,7 +185,7 @@ public TerminalBackgroundImageStretchMode BackgroundImageStretchMode { get; set;
 
 #### Property Value
 
-[TerminalBackgroundImageStretchMode](./webmaster442.windowsterminal.fragments.terminalbackgroundimagestretchmode.md)<br>
+[TerminalBackgroundImageStretchMode](webmaster442.windowsterminal.fragments.terminalbackgroundimagestretchmode)<br>
 
 ### **Opacity**
 
@@ -235,7 +235,7 @@ public TerminalFont Font { get; set; }
 
 #### Property Value
 
-[TerminalFont](./webmaster442.windowsterminal.fragments.terminalfont.md)<br>
+[TerminalFont](webmaster442.windowsterminal.fragments.terminalfont)<br>
 
 ## Constructors
 
@@ -261,7 +261,7 @@ protected TerminalProfile(TerminalProfile original)
 
 #### Parameters
 
-`original` [TerminalProfile](./webmaster442.windowsterminal.fragments.terminalprofile.md)<br>
+`original` [TerminalProfile](webmaster442.windowsterminal.fragments.terminalprofile)<br>
 
 ## Methods
 
@@ -280,7 +280,7 @@ Anaconda3 install path.
 
 #### Returns
 
-[TerminalProfile](./webmaster442.windowsterminal.fragments.terminalprofile.md)<br>
+[TerminalProfile](webmaster442.windowsterminal.fragments.terminalprofile)<br>
 A terminal profile configured for Anaconda3.
 
 ### **CreateCmder(String)**
@@ -298,7 +298,7 @@ Cmder install path.
 
 #### Returns
 
-[TerminalProfile](./webmaster442.windowsterminal.fragments.terminalprofile.md)<br>
+[TerminalProfile](webmaster442.windowsterminal.fragments.terminalprofile)<br>
 A terminal profile configured for Cmder
 
 ### **CreateCygwin(String)**
@@ -316,7 +316,7 @@ Cygwin install path.
 
 #### Returns
 
-[TerminalProfile](./webmaster442.windowsterminal.fragments.terminalprofile.md)<br>
+[TerminalProfile](webmaster442.windowsterminal.fragments.terminalprofile)<br>
 A terminal profile configured for Cygwin
 
 ### **CreateFarManager(String)**
@@ -334,7 +334,7 @@ Far manager install path.
 
 #### Returns
 
-[TerminalProfile](./webmaster442.windowsterminal.fragments.terminalprofile.md)<br>
+[TerminalProfile](webmaster442.windowsterminal.fragments.terminalprofile)<br>
 A terminal profile configured for Far
 
 ### **CreateGitBash(String)**
@@ -352,7 +352,7 @@ Git bash install path
 
 #### Returns
 
-[TerminalProfile](./webmaster442.windowsterminal.fragments.terminalprofile.md)<br>
+[TerminalProfile](webmaster442.windowsterminal.fragments.terminalprofile)<br>
 A terminal profile configured for git bash
 
 ### **ToString()**
@@ -411,7 +411,7 @@ public bool Equals(TerminalProfile other)
 
 #### Parameters
 
-`other` [TerminalProfile](./webmaster442.windowsterminal.fragments.terminalprofile.md)<br>
+`other` [TerminalProfile](webmaster442.windowsterminal.fragments.terminalprofile)<br>
 
 #### Returns
 
@@ -425,7 +425,7 @@ public TerminalProfile <Clone>$()
 
 #### Returns
 
-[TerminalProfile](./webmaster442.windowsterminal.fragments.terminalprofile.md)<br>
+[TerminalProfile](webmaster442.windowsterminal.fragments.terminalprofile)<br>
 
 ---
 

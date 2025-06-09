@@ -12,7 +12,7 @@ Represents an image Size
 public struct Size
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Size](./webmaster442.windowsterminal.size.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Size](webmaster442.windowsterminal.size)<br>
 Implements [IEquatable&lt;Size&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
 Attributes [IsReadOnlyAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.isreadonlyattribute)
 
@@ -82,18 +82,18 @@ Size GetSize(Size maxSize, Size imageSize, SizeMode sizeMode)
 
 #### Parameters
 
-`maxSize` [Size](./webmaster442.windowsterminal.size.md)<br>
+`maxSize` [Size](webmaster442.windowsterminal.size)<br>
 Maximum avaliable size
 
-`imageSize` [Size](./webmaster442.windowsterminal.size.md)<br>
+`imageSize` [Size](webmaster442.windowsterminal.size)<br>
 Image size
 
-`sizeMode` [SizeMode](./webmaster442.windowsterminal.sizemode.md)<br>
+`sizeMode` [SizeMode](webmaster442.windowsterminal.sizemode)<br>
 Size mode
 
 #### Returns
 
-[Size](./webmaster442.windowsterminal.size.md)<br>
+[Size](webmaster442.windowsterminal.size)<br>
 A final, calculated size
 
 ### **GetHashCode()**
@@ -128,7 +128,7 @@ bool Equals(Size other)
 
 #### Parameters
 
-`other` [Size](./webmaster442.windowsterminal.size.md)<br>
+`other` [Size](webmaster442.windowsterminal.size)<br>
 
 #### Returns
 

@@ -12,7 +12,7 @@ Represents a color in RGB format.
 public struct Color
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Color](./webmaster442.windowsterminal.color.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Color](webmaster442.windowsterminal.color)<br>
 Implements [IParsable&lt;Color&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iparsable-1), [IEquatable&lt;Color&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
 Attributes [IsReadOnlyAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.isreadonlyattribute)
 
@@ -58,7 +58,7 @@ public byte B { get; }
 
 ### **Color(Byte, Byte, Byte)**
 
-Initializes a new instance of the [Color](./webmaster442.windowsterminal.color.md) struct with the specified RGB values.
+Initializes a new instance of the [Color](webmaster442.windowsterminal.color) struct with the specified RGB values.
 
 ```csharp
 Color(byte r, byte g, byte b)
@@ -95,7 +95,7 @@ format provider
 
 #### Returns
 
-[Color](./webmaster442.windowsterminal.color.md)<br>
+[Color](webmaster442.windowsterminal.color)<br>
 A color in RGB space
 
 #### Exceptions
@@ -119,7 +119,7 @@ string representation. Supported formats are: Supported are: rgb(r, g, b), ##rrg
 `provider` [IFormatProvider](https://docs.microsoft.com/en-us/dotnet/api/system.iformatprovider)<br>
 format provider
 
-`result` [Color&](./webmaster442.windowsterminal.color&.md)<br>
+`result` [Color&](webmaster442.windowsterminal.color&)<br>
 A color in RGB space
 
 #### Returns
@@ -148,7 +148,7 @@ Color light
 
 #### Returns
 
-[Color](./webmaster442.windowsterminal.color.md)<br>
+[Color](webmaster442.windowsterminal.color)<br>
 A color in RGB space
 
 ### **ToString()**
@@ -193,7 +193,7 @@ bool Equals(Color other)
 
 #### Parameters
 
-`other` [Color](./webmaster442.windowsterminal.color.md)<br>
+`other` [Color](webmaster442.windowsterminal.color)<br>
 
 #### Returns
 

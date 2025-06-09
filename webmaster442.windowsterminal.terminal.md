@@ -12,7 +12,7 @@ Windows terminal interaction class
 public static class Terminal
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Terminal](./webmaster442.windowsterminal.terminal.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Terminal](webmaster442.windowsterminal.terminal)
 
 ## Properties
 
@@ -96,7 +96,7 @@ public static void SetProgressbar(ProgressbarState progressbarState, int value)
 
 #### Parameters
 
-`progressbarState` [ProgressbarState](./webmaster442.windowsterminal.progressbarstate.md)<br>
+`progressbarState` [ProgressbarState](webmaster442.windowsterminal.progressbarstate)<br>
 Progress bar state
 
 `value` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>

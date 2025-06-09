@@ -60,7 +60,7 @@ Vertical coordinate
 
 #### Returns
 
-[Color](./webmaster442.windowsterminal.color.md)<br>
+[Color](webmaster442.windowsterminal.color)<br>
 Color at given position
 
 ### **FromStream(Stream, Nullable&lt;SixelOptions&gt;)**
@@ -81,7 +81,7 @@ Sixel conversion options
 
 #### Returns
 
-[ISixelImage](./webmaster442.windowsterminal.isixelimage.md)<br>
+[ISixelImage](webmaster442.windowsterminal.isixelimage)<br>
 An ISixelImage instance
 
 ### **FromFile(String, Nullable&lt;SixelOptions&gt;)**
@@ -102,7 +102,7 @@ Image file path
 
 #### Returns
 
-[ISixelImage](./webmaster442.windowsterminal.isixelimage.md)<br>
+[ISixelImage](webmaster442.windowsterminal.isixelimage)<br>
 An ISixelImage instance
 
 ---

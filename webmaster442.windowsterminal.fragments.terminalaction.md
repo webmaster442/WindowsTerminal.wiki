@@ -12,7 +12,7 @@ A terminal action
 public class TerminalAction
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TerminalAction](./webmaster442.windowsterminal.fragments.terminalaction.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TerminalAction](webmaster442.windowsterminal.fragments.terminalaction)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute), [RequiredMemberAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.requiredmemberattribute)
 
 ## Properties
@@ -27,7 +27,7 @@ public TerminalCommand Command { get; set; }
 
 #### Property Value
 
-[TerminalCommand](./webmaster442.windowsterminal.fragments.terminalcommand.md)<br>
+[TerminalCommand](webmaster442.windowsterminal.fragments.terminalcommand)<br>
 
 ### **Name**
 

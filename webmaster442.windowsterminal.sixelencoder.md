@@ -13,7 +13,7 @@ Sixel image protocol encoder
 public static class SixelEncoder
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SixelEncoder](./webmaster442.windowsterminal.sixelencoder.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SixelEncoder](webmaster442.windowsterminal.sixelencoder)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute), [ExtensionAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.extensionattribute)
 
 ## Methods
@@ -30,7 +30,7 @@ public static string Encode(ISixelImage image)
 
 #### Parameters
 
-`image` [ISixelImage](./webmaster442.windowsterminal.isixelimage.md)<br>
+`image` [ISixelImage](webmaster442.windowsterminal.isixelimage)<br>
 An ISixelImage to encode
 
 #### Returns

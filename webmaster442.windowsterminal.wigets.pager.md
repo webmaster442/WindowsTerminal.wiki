@@ -12,7 +12,7 @@ Allows to display text in a paginated way
 public class Pager : WigetBase
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WigetBase](./webmaster442.windowsterminal.wigets.wigetbase.md) → [Pager](./webmaster442.windowsterminal.wigets.pager.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WigetBase](webmaster442.windowsterminal.wigets.wigetbase) → [Pager](webmaster442.windowsterminal.wigets.pager)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
 ## Properties
@@ -56,7 +56,7 @@ public Pager(TextReader reader, PagerOptions options)
 `reader` [TextReader](https://docs.microsoft.com/en-us/dotnet/api/system.io.textreader)<br>
 A Text reader that supplies the text
 
-`options` [PagerOptions](./webmaster442.windowsterminal.wigets.pageroptions.md)<br>
+`options` [PagerOptions](webmaster442.windowsterminal.wigets.pageroptions)<br>
 Pager options
 
 ### **Pager(String, PagerOptions)**
@@ -72,7 +72,7 @@ public Pager(string text, PagerOptions options)
 `text` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 Text to paginate
 
-`options` [PagerOptions](./webmaster442.windowsterminal.wigets.pageroptions.md)<br>
+`options` [PagerOptions](webmaster442.windowsterminal.wigets.pageroptions)<br>
 Pager options
 
 ## Methods

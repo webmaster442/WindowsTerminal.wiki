@@ -12,7 +12,7 @@ Controls image to sixel conversion options
 public struct SixelOptions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [SixelOptions](./webmaster442.windowsterminal.sixeloptions.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [SixelOptions](webmaster442.windowsterminal.sixeloptions)<br>
 Implements [IEquatable&lt;SixelOptions&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)
 
 ## Fields
@@ -50,7 +50,7 @@ public SizeMode SizeMode { get; set; }
 
 #### Property Value
 
-[SizeMode](./webmaster442.windowsterminal.sizemode.md)<br>
+[SizeMode](webmaster442.windowsterminal.sizemode)<br>
 
 ### **Colors**
 
@@ -119,7 +119,7 @@ bool Equals(SixelOptions other)
 
 #### Parameters
 
-`other` [SixelOptions](./webmaster442.windowsterminal.sixeloptions.md)<br>
+`other` [SixelOptions](webmaster442.windowsterminal.sixeloptions)<br>
 
 #### Returns
 

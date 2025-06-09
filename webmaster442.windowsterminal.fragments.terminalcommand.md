@@ -12,7 +12,7 @@ Represents a terminal command
 public sealed class TerminalCommand
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TerminalCommand](./webmaster442.windowsterminal.fragments.terminalcommand.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TerminalCommand](webmaster442.windowsterminal.fragments.terminalcommand)<br>
 Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
 
 ## Fields
@@ -140,7 +140,7 @@ The text input to feed into the shell.
 
 #### Returns
 
-[TerminalCommand](./webmaster442.windowsterminal.fragments.terminalcommand.md)<br>
+[TerminalCommand](webmaster442.windowsterminal.fragments.terminalcommand)<br>
 A command that sends text input to the shell.
 
 ### **AdjustOpacity(Int32, Nullable&lt;Boolean&gt;)**
@@ -161,7 +161,7 @@ If true, then adjust the current opacity by the given opacity parameter. If fals
 
 #### Returns
 
-[TerminalCommand](./webmaster442.windowsterminal.fragments.terminalcommand.md)<br>
+[TerminalCommand](webmaster442.windowsterminal.fragments.terminalcommand)<br>
 A command that adjusts opacity
 
 ### **SetColorScheme(String)**
@@ -179,7 +179,7 @@ The name of the color scheme to apply.
 
 #### Returns
 
-[TerminalCommand](./webmaster442.windowsterminal.fragments.terminalcommand.md)<br>
+[TerminalCommand](webmaster442.windowsterminal.fragments.terminalcommand)<br>
 
 ---
 

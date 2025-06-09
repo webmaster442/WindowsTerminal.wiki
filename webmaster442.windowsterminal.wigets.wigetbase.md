@@ -12,7 +12,7 @@ Base class for wigets
 public abstract class WigetBase
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WigetBase](./webmaster442.windowsterminal.wigets.wigetbase.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WigetBase](webmaster442.windowsterminal.wigets.wigetbase)
 
 ## Properties
 

@@ -12,7 +12,7 @@ Progress bar display
 public class Progressbar : WigetBase, System.IProgress`1[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.IProgress`1[[System.Double, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.IProgress`1[[System.Single, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WigetBase](./webmaster442.windowsterminal.wigets.wigetbase.md) → [Progressbar](./webmaster442.windowsterminal.wigets.progressbar.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WigetBase](webmaster442.windowsterminal.wigets.wigetbase) → [Progressbar](webmaster442.windowsterminal.wigets.progressbar)<br>
 Implements [IProgress&lt;Int32&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iprogress-1), [IProgress&lt;Double&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iprogress-1), [IProgress&lt;Single&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iprogress-1)
 
 ## Properties
