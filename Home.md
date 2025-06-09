@@ -2,64 +2,64 @@
 
 ## Webmaster442.WindowsTerminal
 
-[Color](./webmaster442.windowsterminal.color.md)
+[Color](./webmaster442.windowsterminal.color)
 
-[EnvironmentVariables](./webmaster442.windowsterminal.environmentvariables.md)
+[EnvironmentVariables](./webmaster442.windowsterminal.environmentvariables)
 
-[InstallDetector](./webmaster442.windowsterminal.installdetector.md)
+[InstallDetector](./webmaster442.windowsterminal.installdetector)
 
-[InstallResult](./webmaster442.windowsterminal.installresult.md)
+[InstallResult](./webmaster442.windowsterminal.installresult)
 
-[ISixelImage](./webmaster442.windowsterminal.isixelimage.md)
+[ISixelImage](./webmaster442.windowsterminal.isixelimage)
 
-[MusicStringBuilder](./webmaster442.windowsterminal.musicstringbuilder.md)
+[MusicStringBuilder](./webmaster442.windowsterminal.musicstringbuilder)
 
-[Note](./webmaster442.windowsterminal.note.md)
+[Note](./webmaster442.windowsterminal.note)
 
-[ProgressbarState](./webmaster442.windowsterminal.progressbarstate.md)
+[ProgressbarState](./webmaster442.windowsterminal.progressbarstate)
 
-[SixelEncoder](./webmaster442.windowsterminal.sixelencoder.md)
+[SixelEncoder](./webmaster442.windowsterminal.sixelencoder)
 
-[SixelOptions](./webmaster442.windowsterminal.sixeloptions.md)
+[SixelOptions](./webmaster442.windowsterminal.sixeloptions)
 
-[Size](./webmaster442.windowsterminal.size.md)
+[Size](./webmaster442.windowsterminal.size)
 
-[SizeMode](./webmaster442.windowsterminal.sizemode.md)
+[SizeMode](./webmaster442.windowsterminal.sizemode)
 
-[Terminal](./webmaster442.windowsterminal.terminal.md)
+[Terminal](./webmaster442.windowsterminal.terminal)
 
-[TerminalColor](./webmaster442.windowsterminal.terminalcolor.md)
+[TerminalColor](./webmaster442.windowsterminal.terminalcolor)
 
-[TerminalFormattedStringBuilder](./webmaster442.windowsterminal.terminalformattedstringbuilder.md)
+[TerminalFormattedStringBuilder](./webmaster442.windowsterminal.terminalformattedstringbuilder)
 
 ## Webmaster442.WindowsTerminal.Fragments
 
-[TerminalAction](./webmaster442.windowsterminal.fragments.terminalaction.md)
+[TerminalAction](./webmaster442.windowsterminal.fragments.terminalaction)
 
-[TerminalBackgroundImageAlignment](./webmaster442.windowsterminal.fragments.terminalbackgroundimagealignment.md)
+[TerminalBackgroundImageAlignment](./webmaster442.windowsterminal.fragments.terminalbackgroundimagealignment)
 
-[TerminalBackgroundImageStretchMode](./webmaster442.windowsterminal.fragments.terminalbackgroundimagestretchmode.md)
+[TerminalBackgroundImageStretchMode](./webmaster442.windowsterminal.fragments.terminalbackgroundimagestretchmode)
 
-[TerminalCommand](./webmaster442.windowsterminal.fragments.terminalcommand.md)
+[TerminalCommand](./webmaster442.windowsterminal.fragments.terminalcommand)
 
-[TerminalFont](./webmaster442.windowsterminal.fragments.terminalfont.md)
+[TerminalFont](./webmaster442.windowsterminal.fragments.terminalfont)
 
-[TerminalFontWeight](./webmaster442.windowsterminal.fragments.terminalfontweight.md)
+[TerminalFontWeight](./webmaster442.windowsterminal.fragments.terminalfontweight)
 
-[TerminalFragment](./webmaster442.windowsterminal.fragments.terminalfragment.md)
+[TerminalFragment](./webmaster442.windowsterminal.fragments.terminalfragment)
 
-[TerminalProfile](./webmaster442.windowsterminal.fragments.terminalprofile.md)
+[TerminalProfile](./webmaster442.windowsterminal.fragments.terminalprofile)
 
-[TerminalScheme](./webmaster442.windowsterminal.fragments.terminalscheme.md)
+[TerminalScheme](./webmaster442.windowsterminal.fragments.terminalscheme)
 
-[TerminalSchemes](./webmaster442.windowsterminal.fragments.terminalschemes.md)
+[TerminalSchemes](./webmaster442.windowsterminal.fragments.terminalschemes)
 
 ## Webmaster442.WindowsTerminal.Wigets
 
-[Pager](./webmaster442.windowsterminal.wigets.pager.md)
+[Pager](./webmaster442.windowsterminal.wigets.pager)
 
-[PagerOptions](./webmaster442.windowsterminal.wigets.pageroptions.md)
+[PagerOptions](./webmaster442.windowsterminal.wigets.pageroptions)
 
-[Progressbar](./webmaster442.windowsterminal.wigets.progressbar.md)
+[Progressbar](./webmaster442.windowsterminal.wigets.progressbar)
 
-[WigetBase](./webmaster442.windowsterminal.wigets.wigetbase.md)
+[WigetBase](./webmaster442.windowsterminal.wigets.wigetbase)
