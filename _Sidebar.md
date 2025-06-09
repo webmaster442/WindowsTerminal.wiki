@@ -1,3 +1,4 @@
 # Documentation
 
-[Home](Home)
+* [Home](Home)
+* [Classes](webmaster442.windowsterminal)
